@@ -27,6 +27,7 @@
         "zh": "Redis 客户端插件，支持连接管理与数据浏览。连接与分组在面板中管理，密码保存在 DSH 凭证库而非浏览器；支持服务器信息、键扫描、按类型查看值、TTL、命令执行与导入导出。"
       },
       "author": "gougou1993",
+      "icon": "https://raw.githubusercontent.com/gougou1993/dsh-redis-client/main/icon.png",
       "homepage": "https://github.com/gougou1993/dsh-redis-client#readme",
       "repository": {
         "url": "https://github.com/gougou1993/dsh-redis-client"
@@ -55,6 +56,7 @@
         "zh": "面向 DSH 的 MySQL 客户端，支持连接管理、多查询标签、SQL 执行与 EXPLAIN、表结构浏览、数据库与用户管理。宿主端用纯 JavaScript 的 mysql2 驱动，无需本地 mysql 命令行；密码保存在 DSH 凭证库而非浏览器。"
       },
       "author": "gougou1993",
+      "icon": "https://raw.githubusercontent.com/gougou1993/dsh-mysql-client/main/icon.png",
       "homepage": "https://github.com/gougou1993/dsh-mysql-client#readme",
       "repository": {
         "url": "https://github.com/gougou1993/dsh-mysql-client"
@@ -83,6 +85,7 @@
         "zh": "DSH 轻量便签插件：左侧栏入口打开彩色便签面板，自动保存在浏览器本地。支持置顶、换色、搜索、归档与废纸篓（软删除、放回原处、清空）、多选批量删除/归档/放回，以及 JSON 导入导出。"
       },
       "author": "gougou1993",
+      "icon": "https://raw.githubusercontent.com/gougou1993/dsh-sticky-notes/main/icon.png",
       "homepage": "https://github.com/gougou1993/dsh-sticky-notes#readme",
       "repository": {
         "url": "https://github.com/gougou1993/dsh-sticky-notes"
@@ -111,6 +114,7 @@
         "zh": "类 Postman 的 DSH 接口调试工具：构造并发送 HTTP 请求、集合树管理请求、环境与变量管理、Swagger/OpenAPI 导入、完整请求/响应日志。请求由宿主端 fetch 执行，仅支持 http:// 与 https:// 地址。"
       },
       "author": "gougou1993",
+      "icon": "https://raw.githubusercontent.com/gougou1993/dsh-tree-new-bee-api-client/main/icon.png",
       "homepage": "https://github.com/gougou1993/dsh-tree-new-bee-api-client#readme",
       "repository": {
         "url": "https://github.com/gougou1993/dsh-tree-new-bee-api-client"
@@ -139,6 +143,7 @@
         "zh": "一个有趣的定时下班提醒插件。打开左侧「下班铃」入口，配置好时间和文案，到点弹出提醒，附带滑入动画、文案轮播、提示音与打卡日历。纯 Client 插件，配置与打卡记录保存在浏览器 localStorage。"
       },
       "author": "gougou1993",
+      "icon": "https://raw.githubusercontent.com/gougou1993/dsh-off-duty/main/icon.png",
       "homepage": "https://github.com/gougou1993/dsh-off-duty#readme",
       "repository": {
         "url": "https://github.com/gougou1993/dsh-off-duty"
