@@ -1,23 +1,47 @@
 {
   "format": 1,
-  "title": { "en": "gougou1993's Personal Plugin Market", "zh": "gougou1993个人插件市场" },
+  "title": {
+    "en": "gougou1993's Personal Plugin Market",
+    "zh": "gougou1993个人插件市场"
+  },
+  "metadata": {
+    "categories": {
+      "tools": {
+        "title": { "en": "Tools", "zh": "工具" }
+      }
+    }
+  },
   "plugins": [
     {
-      "name": "gougou1993/dsh-redis-client",
-      "owner": "gougou1993",
-      "url": "https://github.com/gougou1993/dsh-redis-client",
-      "npm": "@oakzhong/dsh-redis-client",
-      "category": "tools",
+      "name": "@oakzhong/dsh-redis-client",
+      "title": {
+        "en": "Redis Client",
+        "zh": "Redis 客户端"
+      },
       "description": {
         "en": "A Redis client with connection management and data browsing. Connections and groups are managed in the panel; passwords stay in the DSH credential store, never in the browser. Supports server info, key scan, value view by type, TTL, command execution and import/export.",
         "zh": "Redis 客户端插件，支持连接管理与数据浏览。连接与分组在面板中管理，密码保存在 DSH 凭证库而非浏览器；支持服务器信息、键扫描、按类型查看值、TTL、命令执行与导入导出。"
       },
-      "install": "@oakzhong/dsh-redis-client",
-      "added": "2026-12-09",
+      "author": "gougou1993",
+      "repository": "https://github.com/gougou1993/dsh-redis-client",
+      "category": "tools",
+      "icon": "https://raw.githubusercontent.com/gougou1993/dsh-redis-client/main/icon.svg",
       "screenshots": [
         "https://raw.githubusercontent.com/gougou1993/dsh-redis-client/main/assets/shot-1.png",
         "https://raw.githubusercontent.com/gougou1993/dsh-redis-client/main/assets/shot-2.png",
         "https://raw.githubusercontent.com/gougou1993/dsh-redis-client/main/assets/shot-3.png"
+      ],
+      "versions": [
+        {
+          "version": "1.2.12",
+          "publishTimestamp": 1796791914,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        }
       ]
     }
   ]
