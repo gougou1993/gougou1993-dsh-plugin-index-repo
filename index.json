@@ -7,7 +7,10 @@
   "metadata": {
     "categories": {
       "tools": {
-        "title": { "en": "Tools", "zh": "工具" }
+        "title": {
+          "en": "Tools",
+          "zh": "工具"
+        }
       }
     }
   },
@@ -23,14 +26,10 @@
         "zh": "Redis 客户端插件，支持连接管理与数据浏览。连接与分组在面板中管理，密码保存在 DSH 凭证库而非浏览器；支持服务器信息、键扫描、按类型查看值、TTL、命令执行与导入导出。"
       },
       "author": "gougou1993",
-      "repository": "https://github.com/gougou1993/dsh-redis-client",
-      "category": "tools",
-      "icon": "https://raw.githubusercontent.com/gougou1993/dsh-redis-client/main/icon.svg",
-      "screenshots": [
-        "https://raw.githubusercontent.com/gougou1993/dsh-redis-client/main/assets/shot-1.png",
-        "https://raw.githubusercontent.com/gougou1993/dsh-redis-client/main/assets/shot-2.png",
-        "https://raw.githubusercontent.com/gougou1993/dsh-redis-client/main/assets/shot-3.png"
-      ],
+      "homepage": "https://github.com/gougou1993/dsh-redis-client#readme",
+      "repository": {
+        "url": "https://github.com/gougou1993/dsh-redis-client"
+      },
       "versions": [
         {
           "version": "1.2.12",
