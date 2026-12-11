@@ -58,8 +58,8 @@
         "zh": "MySQL 客户端"
       },
       "description": {
-        "en": "A MySQL client for DSH with connection management, query tabs, SQL execution and EXPLAIN, table structure browsing, database and user administration. Uses the pure-JavaScript mysql2 driver on the Host, so no local mysql CLI is needed; passwords live in the DSH credential store, never in the browser.",
-        "zh": "面向 DSH 的 MySQL 客户端，支持连接管理、多查询标签、SQL 执行与 EXPLAIN、表结构浏览、数据库与用户管理。宿主端用纯 JavaScript 的 mysql2 驱动，无需本地 mysql 命令行；密码保存在 DSH 凭证库而非浏览器。"
+        "en": "A MySQL client for DSH with connection management, query tabs, SQL execution and EXPLAIN, table structure browsing, database and user administration. Uses pure-JavaScript mysql2 on the Host; passwords live in the DSH credential store. Adds close-connection plus 9 read-only agent tools and /mysql commands.",
+        "zh": "面向 DSH 的 MySQL 客户端，支持连接管理、多查询标签、SQL 执行与 EXPLAIN、表结构浏览、数据库与用户管理。使用纯 JavaScript 的 mysql2 驱动，无需本地 mysql 命令行；密码保存在 DSH 凭证库。新增关闭连接、9 个只读 Agent Tool 与 /mysql 命令。"
       },
       "author": "gougou1993",
       "icon": "https://raw.githubusercontent.com/gougou1993/dsh-mysql-client/main/icon.png",
@@ -75,8 +75,8 @@
       },
       "versions": [
         {
-          "version": "1.2.10",
-          "publishTimestamp": 1796877062,
+          "version": "1.3.0",
+          "publishTimestamp": 1796992222,
           "source": {
             "type": "npm"
           },
