@@ -14,7 +14,7 @@
       }
     }
   },
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "plugins": [
     {
       "name": "@oakzhong/dsh-redis-client",
@@ -40,8 +40,8 @@
       },
       "versions": [
         {
-          "version": "1.3.4",
-          "publishTimestamp": 1796989437,
+          "version": "1.3.5",
+          "publishTimestamp": 1797127097,
           "source": {
             "type": "npm"
           },
