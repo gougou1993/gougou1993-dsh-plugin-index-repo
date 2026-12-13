@@ -75,8 +75,8 @@
       },
       "versions": [
         {
-          "version": "1.3.0",
-          "publishTimestamp": 1796992222,
+          "version": "1.3.1",
+          "publishTimestamp": 1797127497,
           "source": {
             "type": "npm"
           },
@@ -110,8 +110,8 @@
       },
       "versions": [
         {
-          "version": "1.1.27",
-          "publishTimestamp": 1796924485,
+          "version": "1.1.28",
+          "publishTimestamp": 1797127497,
           "source": {
             "type": "npm"
           },
@@ -145,8 +145,8 @@
       },
       "versions": [
         {
-          "version": "1.3.11",
-          "publishTimestamp": 1796877062,
+          "version": "1.3.12",
+          "publishTimestamp": 1797127497,
           "source": {
             "type": "npm"
           },
@@ -180,8 +180,8 @@
       },
       "versions": [
         {
-          "version": "1.0.10",
-          "publishTimestamp": 1797072171,
+          "version": "1.0.11",
+          "publishTimestamp": 1797127497,
           "source": {
             "type": "npm"
           },
