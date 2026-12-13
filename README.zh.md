@@ -3,7 +3,7 @@
 ![图标](icon.png)
 
 [![DSH](https://img.shields.io/badge/DeepSeek%20Harness-插件索引-blue)](https://github.com/deepseek-ai/deepseek-harness)
-[![plugins](https://img.shields.io/badge/插件数-5-green)](index.json)
+[![plugins](https://img.shields.io/badge/插件数-6-green)](index.json)
 
 面向 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的个人插件索引（format 1），收录 `gougou1993` 自行开发的插件，可作为 DSH 插件市场的自定义索引源。
 
@@ -23,11 +23,12 @@ https://raw.githubusercontent.com/gougou1993/gougou1993-dsh-plugin-index-repo/ma
 
 | 插件 | 版本 | 简介 |
 |---|---|---|
-| `@oakzhong/dsh-redis-client` | 1.2.12 | 支持连接管理与数据浏览的 Redis 客户端 |
-| `@oakzhong/dsh-mysql-client` | 1.2.8 | 支持多查询标签、SQL 执行与库用户管理的 MySQL 客户端 |
-| `@oakzhong/dsh-sticky-notes` | 1.1.18 | 轻量便签面板 |
-| `@oakzhong/dsh-tree-new-bee-api-client` | 1.3.9 | 类 Postman 的接口调试工具 |
-| `@oakzhong/dsh-off-duty` | 1.0.7 | 定时下班提醒 |
+| `@oakzhong/dsh-redis-client` | 1.3.6 | Redis 客户端：连接管理、键值浏览与只读 Agent 工具 |
+| `@oakzhong/dsh-mysql-client` | 1.3.3 | MySQL 客户端：多查询标签、SQL 执行、库用户管理与只读 Agent 工具 |
+| `@oakzhong/dsh-sticky-notes` | 1.1.29 | 轻量便签面板：归档、废纸篓与 Agent 工具 |
+| `@oakzhong/dsh-tree-new-bee-api-client` | 1.4.0 | 类 Postman 接口调试工具：集合、环境与 Agent 工具 |
+| `@oakzhong/dsh-off-duty` | 1.0.12 | 定时下班提醒：动画效果与打卡日历 |
+| `@oakzhong/dsh-file-manager` | 1.0.8 | 工作区文件管理：浏览、预览、编辑与文件/文件夹操作 |
 
 ## 格式说明
 

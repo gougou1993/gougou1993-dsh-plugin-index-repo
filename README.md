@@ -3,7 +3,7 @@
 ![Icon](icon.png)
 
 [![DSH](https://img.shields.io/badge/DeepSeek%20Harness-plugin%20index-blue)](https://github.com/deepseek-ai/deepseek-harness)
-[![plugins](https://img.shields.io/badge/plugins-5-green)](index.json)
+[![plugins](https://img.shields.io/badge/plugins-6-green)](index.json)
 
 A personal plugin index (format 1) for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). It lists the self-developed plugins of `gougou1993` and can be added as a custom index source in the DSH plugin market.
 
@@ -23,11 +23,12 @@ The Discover tab and the `plugin_market` agent tool then search the same entries
 
 | Plugin | Version | Description |
 |---|---|---|
-| `@oakzhong/dsh-redis-client` | 1.2.12 | Redis client with connection management and data browsing |
-| `@oakzhong/dsh-mysql-client` | 1.2.8 | MySQL client with query tabs, SQL execution and administration |
-| `@oakzhong/dsh-sticky-notes` | 1.1.18 | Lightweight sticky notes panel |
-| `@oakzhong/dsh-tree-new-bee-api-client` | 1.3.9 | Postman-like API testing tool |
-| `@oakzhong/dsh-off-duty` | 1.0.7 | Scheduled off-work reminder |
+| `@oakzhong/dsh-redis-client` | 1.3.6 | Redis client with connection management, key browsing and read-only agent tools |
+| `@oakzhong/dsh-mysql-client` | 1.3.3 | MySQL client with query tabs, SQL execution, administration and read-only agent tools |
+| `@oakzhong/dsh-sticky-notes` | 1.1.29 | Lightweight sticky notes panel with archive, trash and agent tools |
+| `@oakzhong/dsh-tree-new-bee-api-client` | 1.4.0 | Postman-like API testing tool with collections, environments and agent tools |
+| `@oakzhong/dsh-off-duty` | 1.0.12 | Scheduled off-work reminder with animations and check-in calendar |
+| `@oakzhong/dsh-file-manager` | 1.0.8 | Workspace file manager: browse, preview, edit and manage files and folders |
 
 ## Format
 
