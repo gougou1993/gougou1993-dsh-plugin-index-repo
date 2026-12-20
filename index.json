@@ -198,8 +198,8 @@
         "zh": "文件管理"
       },
       "description": {
-        "en": "A workspace file manager for DSH: browse directories, preview and edit text files, manage files/folders, and open or reveal them in Finder/Explorer.",
-        "zh": "DSH 工作区文件管理插件：左侧栏面板浏览目录、预览与编辑文本，支持新建/重命名/删除文件与文件夹，并可在访达/资源管理器中打开或定位。"
+        "en": "A workspace file manager for DSH: browse directories, preview and edit text files, manage files/folders, open or reveal them in Finder/Explorer, and open directories in the system terminal.",
+        "zh": "DSH 工作区文件管理插件：左侧栏面板浏览目录、预览与编辑文本，支持新建/重命名/删除文件与文件夹，可在访达/资源管理器中打开或定位，并可在系统终端中打开目录。"
       },
       "author": "gougou1993",
       "icon": "https://raw.githubusercontent.com/gougou1993/dsh-file-manager/main/icon.png",
@@ -215,8 +215,8 @@
       },
       "versions": [
         {
-          "version": "1.1.0",
-          "publishTimestamp": 1797764526,
+          "version": "1.1.1",
+          "publishTimestamp": 1797766637,
           "source": {
             "type": "npm"
           },
