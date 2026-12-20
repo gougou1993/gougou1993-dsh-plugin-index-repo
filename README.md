@@ -28,7 +28,7 @@ The Discover tab and the `plugin_market` agent tool then search the same entries
 | `@oakzhong/dsh-sticky-notes` | 1.1.29 | Lightweight sticky notes panel with archive, trash and agent tools |
 | `@oakzhong/dsh-tree-new-bee-api-client` | 1.4.0 | Postman-like API testing tool with collections, environments and agent tools |
 | `@oakzhong/dsh-off-duty` | 1.0.12 | Scheduled off-work reminder with animations and check-in calendar |
-| `@oakzhong/dsh-file-manager` | 1.0.9 | Workspace file manager: browse, preview, edit and manage files and folders |
+| `@oakzhong/dsh-file-manager` | 1.1.0 | Workspace file manager: browse, preview, edit and manage files and folders |
 
 ## Format
 
