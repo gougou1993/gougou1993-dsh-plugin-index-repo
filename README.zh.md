@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/gougou1993/gougou1993-dsh-plugin-index-repo/ma
 | `@oakzhong/dsh-sticky-notes` | 1.1.29 | 轻量便签面板：归档、废纸篓与 Agent 工具 |
 | `@oakzhong/dsh-tree-new-bee-api-client` | 1.4.0 | 类 Postman 接口调试工具：集合、环境与 Agent 工具 |
 | `@oakzhong/dsh-off-duty` | 1.0.12 | 定时下班提醒：动画效果与打卡日历 |
-| `@oakzhong/dsh-file-manager` | 1.1.2 | 工作区文件管理：浏览、预览、编辑与文件/文件夹操作 |
+| `@oakzhong/dsh-file-manager` | 1.1.3 | 工作区文件管理：浏览、预览、编辑与文件/文件夹操作 |
 
 ## 格式说明
 
