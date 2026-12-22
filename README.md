@@ -3,7 +3,7 @@
 ![Icon](icon.png)
 
 [![DSH](https://img.shields.io/badge/DeepSeek%20Harness-plugin%20index-blue)](https://github.com/deepseek-ai/deepseek-harness)
-[![plugins](https://img.shields.io/badge/plugins-6-green)](index.json)
+[![plugins](https://img.shields.io/badge/plugins-7-green)](index.json)
 
 A personal plugin index (format 1) for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). It lists the self-developed plugins of `gougou1993` and can be added as a custom index source in the DSH plugin market.
 
@@ -29,6 +29,7 @@ The Discover tab and the `plugin_market` agent tool then search the same entries
 | `@oakzhong/dsh-tree-new-bee-api-client` | 1.4.0 | Postman-like API testing tool with collections, environments and agent tools |
 | `@oakzhong/dsh-off-duty` | 1.0.12 | Scheduled off-work reminder with animations and check-in calendar |
 | `@oakzhong/dsh-file-manager` | 1.1.3 | Workspace file manager: browse, preview, edit and manage files and folders |
+| `@oakzhong/dsh-income-tax` | 1.0.3 | Income tax calculator with monthly, cumulative and annual modes |
 
 ## Format
 

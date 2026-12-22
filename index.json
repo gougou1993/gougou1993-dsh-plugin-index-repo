@@ -14,7 +14,7 @@
       }
     }
   },
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "plugins": [
     {
       "name": "@oakzhong/dsh-redis-client",
@@ -217,6 +217,41 @@
         {
           "version": "1.1.3",
           "publishTimestamp": 1797830511,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@oakzhong/dsh-income-tax",
+      "title": {
+        "en": "Income Tax Calculator",
+        "zh": "个税计算器"
+      },
+      "description": {
+        "en": "A China personal income tax calculator with monthly, cumulative-withholding and annual-settlement modes, special deductions, tax tables, and locally saved inputs.",
+        "zh": "中国个人所得税计算器，支持按月预扣、累计预扣与年度汇算三种方式，含专项附加扣除、税率表查看与本地输入保存。"
+      },
+      "author": "gougou1993",
+      "icon": "https://raw.githubusercontent.com/gougou1993/dsh-income-tax/main/icon.png",
+      "homepage": "https://github.com/gougou1993/dsh-income-tax#readme",
+      "repository": {
+        "url": "https://github.com/gougou1993/dsh-income-tax"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.3",
+          "publishTimestamp": 1797936857,
           "source": {
             "type": "npm"
           },

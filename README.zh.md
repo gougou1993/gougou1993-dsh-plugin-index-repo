@@ -3,7 +3,7 @@
 ![图标](icon.png)
 
 [![DSH](https://img.shields.io/badge/DeepSeek%20Harness-插件索引-blue)](https://github.com/deepseek-ai/deepseek-harness)
-[![plugins](https://img.shields.io/badge/插件数-6-green)](index.json)
+[![plugins](https://img.shields.io/badge/插件数-7-green)](index.json)
 
 面向 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的个人插件索引（format 1），收录 `gougou1993` 自行开发的插件，可作为 DSH 插件市场的自定义索引源。
 
@@ -29,6 +29,7 @@ https://raw.githubusercontent.com/gougou1993/gougou1993-dsh-plugin-index-repo/ma
 | `@oakzhong/dsh-tree-new-bee-api-client` | 1.4.0 | 类 Postman 接口调试工具：集合、环境与 Agent 工具 |
 | `@oakzhong/dsh-off-duty` | 1.0.12 | 定时下班提醒：动画效果与打卡日历 |
 | `@oakzhong/dsh-file-manager` | 1.1.3 | 工作区文件管理：浏览、预览、编辑与文件/文件夹操作 |
+| `@oakzhong/dsh-income-tax` | 1.0.3 | 个税计算器：按月/累计预扣与年度汇算 |
 
 ## 格式说明
 
